@@ -3,7 +3,7 @@
     "id": "979879861091",
     "restype": "watchface",
     "name": "RETRO DIGITAL SOLO",
-    "description": "单窗液晶电子表。\n\n4 样式。长按切换。\n\n- **01 经典** 时间 / 日期 / 步数 / 心率 / 电量\n- **02 薄荷** 小人到旗 = 步数达标\n- **03 夜间** 反显。大字。\n- **04 按键** 12 键。直达应用。\n\n表壳英文为装饰。\n\n## 适配\n\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6\n\n欢迎在小红书关注我 @叫我Brin就好, 我会主要在 astrobox 平台更新资源\n\n本资源使用与astrobox联动的爱发电平台, 为付费表盘的资源",
+    "description": "单窗液晶电子表。\n\n4 样式。长按切换。\n\n- **01 经典** 时间 / 日期 / 步数 / 心率 / 电量\n- **02 薄荷** 小人到旗 = 步数达标\n- **03 夜间** 反显。大字。\n- **04 按键** 12 键。直达应用。\n\n表壳英文为装饰。\n\n## 适配\n\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n欢迎在小红书关注我 @叫我Brin就好, 我会主要在 astrobox 平台更新资源\n\n本资源使用与astrobox联动的爱发电平台, 为付费表盘的资源",
     "preview": [
       "media/03-预览-双机.webp",
       "media/04-预览-四款样式.webp",
@@ -37,6 +37,11 @@
       "versionCode": 65536
     },
     "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/Retro Digital Solo RW6.face",
+      "versionCode": 65536
+    },
+    "xmrw5": {
       "version": "1.0.0",
       "file_name": "downloads/Retro Digital Solo RW6.face",
       "versionCode": 65536
