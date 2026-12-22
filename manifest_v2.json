@@ -3,14 +3,17 @@
     "id": "979879861091",
     "restype": "watchface",
     "name": "RETRO DIGITAL SOLO",
-    "description": "单窗液晶电子表。\n\n4 样式。长按切换。\n\n- **01 经典** 时间 / 日期 / 步数 / 心率 / 电量\n- **02 薄荷** 小人到旗 = 步数达标\n- **03 夜间** 反显。大字。\n- **04 按键** 12 键。直达应用。\n\n表壳英文为装饰。\n\n## 适配\n\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n欢迎在小红书关注我 @叫我Brin就好, 我会主要在 astrobox 平台更新资源\n\n本资源使用与astrobox联动的爱发电平台, 为付费表盘的资源",
+    "description": "单窗液晶电子表。\n\n4 样式。长按切换。\n\n- **01 经典** 时间 / 日期 / 步数 / 心率 / 电量\n- **02 薄荷** 小人到旗 = 步数达标\n- **03 夜间** 反显。大字。\n- **04 按键** 12 键。直达应用。\n\n表壳英文为装饰。\n\n## 本次更新\n\n- 液晶窗重画了，阴影和发光更像真的电子表\n- 经典、按键加了太阳能板的格子，夜间加了折线花纹\n- 屏幕上多了蓝牙、勿扰、24H / PM 小图标\n- 息屏有框了，每个样式颜色不一样\n\n## 适配\n\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n欢迎在小红书关注我 @叫我Brin就好, 我会主要在 astrobox 平台更新资源\n\n本资源使用与astrobox联动的爱发电平台, 为付费表盘的资源",
     "preview": [
+      "media/06-预览-新双机.webp",
+      "media/07-预览-新四款样式.webp",
+      "media/08-预览-新液晶近景.webp",
       "media/03-预览-双机.webp",
       "media/04-预览-四款样式.webp",
       "media/05-预览-双表带.webp"
     ],
-    "icon": "media/01-图标-1比1.png",
-    "cover": "media/02-封面-3比2.webp",
+    "icon": "media/01-图标-v2.png",
+    "cover": "media/02-封面-v2.webp",
     "author": [
       {
         "name": "brin",
@@ -27,24 +30,48 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/Retro Digital Solo Pro.face",
-      "versionCode": 65536
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "液晶窗重画了，阴影和发光更像真的电子表\n经典、按键加了太阳能板的格子，夜间加了折线花纹\n屏幕上多了蓝牙、勿扰、24H / PM 小图标\n息屏有框了，每个样式颜色不一样"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/Retro Digital Solo Pro.face",
-      "versionCode": 65536
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "液晶窗重画了，阴影和发光更像真的电子表\n经典、按键加了太阳能板的格子，夜间加了折线花纹\n屏幕上多了蓝牙、勿扰、24H / PM 小图标\n息屏有框了，每个样式颜色不一样"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/Retro Digital Solo RW6.face",
-      "versionCode": 65536
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "液晶窗重画了，阴影和发光更像真的电子表\n经典、按键加了太阳能板的格子，夜间加了折线花纹\n屏幕上多了蓝牙、勿扰、24H / PM 小图标\n息屏有框了，每个样式颜色不一样"
+        }
+      ]
     },
     "xmrw5": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "file_name": "downloads/Retro Digital Solo RW6.face",
-      "versionCode": 65536
+      "versionCode": 65537,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "液晶窗重画了，阴影和发光更像真的电子表\n经典、按键加了太阳能板的格子，夜间加了折线花纹\n屏幕上多了蓝牙、勿扰、24H / PM 小图标\n息屏有框了，每个样式颜色不一样"
+        }
+      ]
     }
   },
   "ext": {
